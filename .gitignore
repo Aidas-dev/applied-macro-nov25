@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Local copy of the Moodle course page, not published.
+moodle/
